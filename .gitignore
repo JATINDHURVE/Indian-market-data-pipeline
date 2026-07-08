@@ -1,0 +1,30 @@
+# ─── Secrets — NEVER commit ────────────────────────────────────────────────
+.env
+*.env
+# NOTE: .env.example is a blank template (key names only) and is intentionally
+#       NOT ignored — it does not match the patterns above (.env.example).
+
+# ─── Downloaded market data (large; users regenerate it with the scripts) ───
+data/
+*.parquet
+
+# ─── Resume / progress checkpoints (live under data/; listed again for safety)
+progress.json
+*progress*.json
+
+# ─── Data-derived review workbook (actual prices, not a summary) ────────────
+reports/daily_data_review.xlsx
+
+# ─── Generated diagnostics artifacts (outputs, logs, plots) ─────────────────
+strategy/**/outputs/
+strategy/**/logs/
+
+# ─── Python / virtualenv / OS junk ──────────────────────────────────────────
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# ─── Breeze auto-generated logs ─────────────────────────────────────────────
+logs/

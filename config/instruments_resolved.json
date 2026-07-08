@@ -1,0 +1,100 @@
+{
+  "Nifty 50": {
+    "stock_code": "NIFTY",
+    "exchange_code": "NIFTY 50",
+    "company_name": "NIFTY 50",
+    "series": "index",
+    "status": "found"
+  },
+  "Bank Nifty": {
+    "stock_code": "CNXBAN",
+    "exchange_code": "NIFTY BANK",
+    "company_name": "NIFTY BANK",
+    "series": "index",
+    "status": "found"
+  },
+  "FinNifty": {
+    "stock_code": "NIFFIN",
+    "exchange_code": "NIFTY FINANCIAL",
+    "company_name": "NIFTY FINANCIAL SERVICES INDEX",
+    "series": "index",
+    "status": "found"
+  },
+  "Nifty Midcap Select": {
+    "stock_code": "NIFSEL",
+    "exchange_code": "NIFTY MIDCAP",
+    "company_name": "NIFTY MIDCAP SELECT",
+    "series": "index",
+    "status": "found"
+  },
+  "India VIX": {
+    "stock_code": "INDVIX",
+    "exchange_code": "INDVIX",
+    "company_name": "INDIA VIX VOLATALITY INDEX",
+    "series": "index",
+    "status": "found"
+  },
+  "Nifty IT": {
+    "stock_code": "CNXIT",
+    "exchange_code": "NIFTY IT",
+    "company_name": "NIFTY IT",
+    "series": "index",
+    "status": "found"
+  },
+  "Reliance": {
+    "stock_code": "RELIND",
+    "exchange_code": "RELIANCE",
+    "company_name": "RELIANCE INDUSTRIES",
+    "series": "EQ",
+    "status": "found"
+  },
+  "HDFC Bank": {
+    "stock_code": "HDFBAN",
+    "exchange_code": "HDFCBANK",
+    "company_name": "HDFC BANK LIMITED",
+    "series": "EQ",
+    "status": "found"
+  },
+  "Infosys": {
+    "stock_code": "INFTEC",
+    "exchange_code": "INFY",
+    "company_name": "INFOSYS LTD",
+    "series": "EQ",
+    "status": "found"
+  },
+  "TCS": {
+    "stock_code": "TCS",
+    "exchange_code": "TCS",
+    "company_name": "TATA CONSULTANCY SERVICES LTD",
+    "series": "EQ",
+    "status": "found"
+  },
+  "SBI": {
+    "stock_code": "STABAN",
+    "exchange_code": "SBIN",
+    "company_name": "STATE BANK OF INDIA",
+    "series": "EQ",
+    "status": "found"
+  },
+  "ICICI Bank": {
+    "stock_code": "ICIBAN",
+    "exchange_code": "ICICIBANK",
+    "company_name": "ICICI BANK LIMITED",
+    "series": "EQ",
+    "status": "found"
+  },
+  "Nifty Energy": {
+    "stock_code": "",
+    "exchange_code": "",
+    "company_name": "",
+    "series": "index",
+    "status": "not_found"
+  },
+  "Nifty FMCG": {
+    "stock_code": "",
+    "exchange_code": "",
+    "company_name": "",
+    "series": "index",
+    "status": "not_found"
+  }
+}
